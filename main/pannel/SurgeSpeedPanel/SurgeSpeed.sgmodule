@@ -1,0 +1,13 @@
+#!name=Surge Speed Panel
+#!desc=手动测速当前代理节点（支持新版 Surge 外部订阅），延迟筛查、两阶段下载、TOP 10；不修改策略、订阅或节点名称。
+#!category=网络工具
+
+# 本地使用：将本模块以及 SurgeSpeed.js 放在 Surge 配置目录。
+# 远程使用：先上传 SurgeSpeed.js，然后把下面 script-path 改成实际 Raw URL。
+# 参数使用 | 分隔；download URL 必须含 {bytes}，服务端按字节数返回文件。
+# 默认不设 update-interval，只在点击 Panel 刷新时测速。
+[Panel]
+SurgeSpeedPanel = title="Surge Speed",content="点击刷新开始测速（仅手动）",style=info,script-name=SurgeSpeed
+
+[Script]
+SurgeSpeed = type=generic,script-path=SurgeSpeed.js,timeout=600,argument="url=https://speed.cloudflare.com/__down?bytes={bytes}|latency_url=https://cp.cloudflare.com/generate_204|latency_status=204|latency_timeout=3|latency_concurrency=16|probe_size=1|probe_timeout=5|probe_concurrency=4|final_size=8|final_timeout=8|final_concurrency=1|candidates=20|top=10|budget=540"
