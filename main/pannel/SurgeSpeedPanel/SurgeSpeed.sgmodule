@@ -10,4 +10,4 @@
 SurgeSpeedPanel = title="Surge Speed",content="点击刷新开始测速（仅手动）",style=info,script-name=SurgeSpeed
 
 [Script]
-SurgeSpeed = type=generic,script-path=SurgeSpeed.js,timeout=600,argument="url=https://speed.cloudflare.com/__down?bytes={bytes}|latency_url=https://cp.cloudflare.com/generate_204|latency_status=204|latency_timeout=3|latency_concurrency=16|probe_size=1|probe_timeout=5|probe_concurrency=4|final_size=8|final_timeout=8|final_concurrency=1|candidates=20|top=10|budget=540"
+SurgeSpeed = type=generic,script-path=https://raw.githubusercontent.com/ybb963416867/surge_pannel/refs/heads/main/main/pannel/SurgeSpeedPanel/SurgeSpeed.js,timeout=600,argument="url=https://speed.cloudflare.com/__down?bytes={bytes}|latency_url=https://cp.cloudflare.com/generate_204|latency_status=204|latency_timeout=3|latency_concurrency=16|probe_size=1|probe_timeout=5|probe_concurrency=4|final_size=8|final_timeout=8|final_concurrency=1|candidates=20|top=10|budget=540"
