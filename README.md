@@ -19,3 +19,5 @@
 - [surge显示IP纯净度的面板](https://raw.githubusercontent.com/ybb963416867/surge_pannel/refs/heads/main/main/pannel/IP-Quality.sgmodule)
 
 - [ai-ip-检测面板](https://raw.githubusercontent.com/ybb963416867/surge_pannel/refs/heads/main/main/pannel/Ai-Check.sgmodule)
+
+- [测速](https://raw.githubusercontent.com/ybb963416867/surge_pannel/refs/heads/main/main/surge/speed.js)
